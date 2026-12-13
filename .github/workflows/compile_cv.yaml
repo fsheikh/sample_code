@@ -1,0 +1,42 @@
+name: Compile CV to PDF
+
+on:
+  push:
+    branches-ignore:
+      - master
+    paths:
+      - 'cv/**'
+  pull_request:
+    branches:
+      - master
+    paths:
+      - 'cv/**'
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile English CV
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: cv/cv.tex # Update to match your English .tex filename
+          working_directory: cv
+          compiler: pdflatex
+
+      - name: Compile German CV
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: cv/cv_de.tex # Update to match your German .tex filename
+          working_directory: cv
+          compiler: pdflatex
+
+      - name: Upload compiled PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: compiled-cvs-${{ github.ref_name }}
+          path: |
+            cv/*.pdf
+          retention-days: 30
