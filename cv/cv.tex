@@ -16,13 +16,16 @@
 \maketitle
 \par{\emph{System engineer with a wealth of experience in automotive, embedded software and high performance computing domains. Looking to advance my career in focus areas of digital signal processing and machine learning.}}
 
+
 \section{Professional Experience}
 \subsection{\textsc{Software Industry}}
+\cventry{2022-Present}{Software Architect}{\href{https://bmwgroup.com/de.html}{BMW AG}}{Munich}{}
+{Lead engineer on video and accelerated computing platform team; involved in specifications, integration, testing and benchmarking of autonomous driving software in accordance with relevant functional safety \href{https://www.iso.org/standard/68388.html}{standards}. Specialist for load balancing, scheduling, resource partitioning and monitoring of image and signal processors (ISP), graphic processing units(GPU) and neural signal processors(NSP) on a modern SOC. Supporting efforts to develop a safe, vendor neutral inference engine for automotive edge AI. }
 \cventry{2017--2022}{Development Specialist}{BMW Car IT GmbH}{Ulm}{}
-{For next generation infotainment ECUs of BMW cars, wrote modern multithreaded
+{For next generation infotainment ECUs of BMW cars, wrote modular multithreaded
 embedded Linux services in C++ to support software updates, diagnosis and inter-node
 communications. Expert level analysis skills to root-cause bugs on both
-\href{https://www.yoctoproject.org/}{yocto Linux} and bare-metal platforms. Proficient in developing and debugging low-level software
+\href{https://www.yoctoproject.org/}{yocto Linux} and bare-metal RTOS/microkernel based platforms. Proficient in developing and debugging low-level software
 including board support packages, bootloaders and device drivers. Comfortable enhancing existing software infrastructure/tools, e.g. supported automated testing of audio stack by writing real-time voice detection algorithms based on octave band heuristics to monitor bluetooth/radio/playback audio quality in cars.}
 
 \cventry{2016--2017}{Software Consultant}{}{Lahore}{}
@@ -65,24 +68,31 @@ unknown noise, bandwidth and fading constraints.}
 \cventry{2005--2009}{PhD Computer Engineering}{Lahore University of Management Sciences}{Lahore}{}{\textit{Thesis: Multi-rate signal processing for software and cognitive radios}}
 \cventry{2003--2005}{MS Computer Engineering}{Lahore University of Management Sciences}{Lahore}{}{\textit{Silver Medal}}
 \cventry{1999--2003}{BSC Electrical Engineering}{University of Engineering and Technology Lahore}{Lahore}{}{Class Rank: 4/60; \textit{Specialization: Computer Engineering}}
+\section{Independent Projects}
+\cvline{}{
+\begin{itemize}
+\item Retrained Resent18 computer vision model to work with audio features like constant-Q transform and MFCC. Used the model to successfully build an AI genre \href{https://github.com/fsheikh/QawwalRang/pull/6}{detector} for south asian classical music.
+\item Extended an open source python \href{https://github.com/pvachon/pygpt}{tool} to parse GPT headers from partition blobs/images
+\item Developed asynchronous \href{https://github.com/starnight/libgpiod-example/pull/1/files}{monitoring} of GPIO line activity in C++ on Linux.
+\item Implemented a sound-level \href{https://github.com/jgaeddert/liquid-dsp/pull/153}{meter} according to IEC 62585 standard in C language
+\end{itemize}}
 
 \section{Skills}
+\subsection{\textsc{Scientific Software}}
+\cvline{}{
+\begin{itemize}
+\item \href{https://pytorch.org/docs/stable/index.html}{PyTorch}, \href{https://onnx.ai/}{ONNX},
+\href{https://www.fast.ai/}{FastAI}, \href{https://numpy.org/doc/stable/}{Numpy}, \href{https://docs.scipy.org/doc/scipy/}{Scipy}
+\item GNU \href{https://www.gnu.org/software/octave/index}{Octave}, MATLAB and its object oriented \href{https://www.mathworks.com/products/matlab/object-oriented-programming.html}{framework}
+\item \href{https://www.khronos.org/opencl/}{OpenCL}, OpenMP, OpenGL, Vulkan
+\item \href{https://lmfit.github.io/lmfit-py/}{lmfit}, \href{https://librosa.org/doc/latest/index.html}{librosa}
+\end{itemize}
+}
 \subsection{\textsc{Programming}}
 \cvline{}{
 \begin{itemize}
 \item C, C++ (11/14), Boost and STL
-\item Python, Java, Assembly language
-\item Unix shell (multiple-flavors) scripting
-\end{itemize}
-}
-\subsection{\textsc{Scientific Software}}
-\cvline{}{
-\begin{itemize}
-\item GNU \href{https://www.gnu.org/software/octave/index}{Octave}
-\item MATLAB and its object oriented \href{https://www.mathworks.com/products/matlab/object-oriented-programming.html}{framework}
-\item Numpy, \href{https://www.scipy.org/}{scipy}, \href{https://pytorch.org/docs/stable/index.html}{PyTorch}
-\item OpenCL, OpenMP
-\item \href{https://lmfit.github.io/lmfit-py/}{lmfit}, \href{https://librosa.org/doc/latest/index.html}{librosa}
+\item Python, Java, Assembly language (x86-64, aarch64)
 \end{itemize}
 }
 \subsection{\textsc{Open source}}
@@ -93,9 +103,10 @@ unknown noise, bandwidth and fading constraints.}
 \item Debugging: \href{https://compiler-rt.llvm.org/}{Clang sanitizers}, \href{https://valgrind.org/}{valgrind}, \href{https://www.gnu.org/software/binutils/}{GNU binutils}
 \item Testing: \href{https://github.com/google/googletest}{gtest/gmock}, \href{https://llvm.org/docs/LibFuzzer.html}{libfuzzer}
 \item Version control: Git, Gerrit, GitLab
+\item Continuous Integration: \href{https://zuul-ci.org/}{Zuul}, jenkins
 \item Virtualization: \href{https://www.qemu.org/}{QEMU}, \href{https://www.docker.com/}{Docker}
 \item Bootloaders: \href{https://www.denx.de/wiki/U-Boot}{U-Boot}, \href{https://source.android.com/setup/build/running}{android fastboot}, \href{https://github.com/dgibson/dtc}{Device tree}
-\item Build systems: \href{https://www.yoctoproject.org/docs/1.6/bitbake-user-manual/bitbake-user-manual.html}{bitbake}, \href{https://www.yoctoproject.org/docs/1.6/bitbake-user-manual/bitbake-user-manual.html}{cmake}, \href{https://www.gnu.org/software/make/}{GNU make}, \href{https://buildroot.org/}{BuildRoot}
+\item Build systems: \href{https://bazel.build/}{bazel}, \href{https://www.yoctoproject.org/docs/1.6/bitbake-user-manual/bitbake-user-manual.html}{bitbake}, \href{https://www.yoctoproject.org/docs/1.6/bitbake-user-manual/bitbake-user-manual.html}{cmake}, \href{https://www.gnu.org/software/make/}{GNU make}, \href{https://buildroot.org/}{BuildRoot}
 \end{itemize}
 }
 \subsection{\textsc{Wireless \& Signal Processing}}
@@ -109,27 +120,22 @@ unknown noise, bandwidth and fading constraints.}
 \cvline{}{
 \begin{itemize}
 \item \href{https://www.iso.org/standard/72439.html}{Diagnostics ISO 14299}, \href{https://www.iso.org/standard/43464.html}{Functional Safety ISO 26262},
-\item GENIVI, \href{https://at.projects.genivi.org/wiki/pages/viewpage.action?pageId=5472311}{CommonAPI},\href{https://github.com/COVESA/dlt-daemon}{DLT}
-\item \href{https://some-ip.com/}{SOME-IP}
+\item \href{https://www.mipi.org/specifications/csi-2}{Camera Serial Interface (MIPI-CSI-2)},
+\href{https://www.analog.com/en/solutions/gigabit-mulitimedia-serial-link.html}{GMSL SerDes}
+\item \href{https://at.projects.genivi.org/wiki/pages/viewpage.action?pageId=5472311}{CommonAPI},
+\href{https://some-ip.com/}{SOME-IP}
+\item \href{https://github.com/COVESA/dlt-daemon}{DLT}
 \end{itemize}
 }
 
 \section{Honors \& Awards}
-\cventry{2019}{Travel Grant}{400\$}{BMW Car IT GmbH}{Partial funding for attending ISMIR host at TU Delft}{}
+\cventry{2019}{Travel Grant}{400\$}{BMW Car IT GmbH}{Partial funding for attending ISMIR hosted at TU Delft}{}
 \cventry{2009}{Travel Grant}{1500\$}{Mentor Graphics}{Funding for attending Embedded systems conference in Boston}{}
 \cventry{2007}{Travel Grant}{500\$}{ICASSP committee}{Conference support grant award to attend Internation conference on Acoustics, Speech and Signal Processing}{}
 \cventry{2007}{Distinction}{LUMS}{Placed on Dean's honor List graduating class MS 2007}{}{}
 \cventry{2003--2008}{Study Grant}{5000\$}{Higher Education Commission Pakistan}{Indigenous PhD scholarship}
 {}
-\section{Projects}
-\cvline{}{
-\begin{itemize}
-\item Developed an embedded coding \href{https://github.com/GermanAutolabs/Embedded-coding-challenge}{challenge} for a former employer to help hire candidates
-\item Released an \href{https://zenodo.org/record/6408796\#.Yl6d6lxBw5k}{audio dataset} for Qawwali genre classification and associated software
-\item Extended an open source python \href{https://github.com/pvachon/pygpt}{tool} to parse GPT headers from partition blobs/images
-\item Developed asynchronous \href{https://github.com/starnight/libgpiod-example/pull/1/files}{monitoring} of GPIO line activity in C++ on Linux.
-\item Implemented a sound-level \href{https://github.com/jgaeddert/liquid-dsp/pull/153}{meter} according to IEC 62585 standard in C language
-\end{itemize}}
+\newpage
 \nocite{*}
 \bibliographystyle{plain}
 \bibliography{publications}
