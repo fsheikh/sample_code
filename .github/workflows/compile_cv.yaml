@@ -22,14 +22,14 @@ jobs:
       - name: Compile English CV
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: cv/cv.tex # Update to match your English .tex filename
+          root_file: cv.tex
           working_directory: cv
           compiler: pdflatex
 
       - name: Compile German CV
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: cv/cv_de.tex # Update to match your German .tex filename
+          root_file: cv_de.tex
           working_directory: cv
           compiler: pdflatex
 
