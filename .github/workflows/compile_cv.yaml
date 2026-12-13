@@ -36,7 +36,7 @@ jobs:
       - name: Upload compiled PDFs
         uses: actions/upload-artifact@v4
         with:
-          name: compiled-cvs-${{ github.ref_name }}
+          name: compiled-cvs
           path: |
             cv/*.pdf
           retention-days: 30
